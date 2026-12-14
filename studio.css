@@ -136,3 +136,47 @@ h3{font-size:1.21rem;line-height:1.28;letter-spacing:-.024em}
 }
 
 .link-arrow{display:inline-block;vertical-align:-.13em;flex:none}
+
+/* Reduced framing and aligned product imagery. */
+:root{--line:#e0e6e2;--soft:#f2f5f2}
+.hero{padding-block:clamp(32px,5.5vw,72px)}
+.hero h1{font-size:clamp(2.72rem,5.4vw,5.2rem)}
+.hero h1 em{color:var(--accent)}
+.hero .lead{max-width:32ch}
+.hero-visual{background:#f1f4f0;border:0;border-radius:16px;padding:clamp(18px,3.4vw,40px)}
+.hero-visual .device{max-width:207px;box-shadow:0 9px 20px #172b251a}
+.device-left,.device-right{rotate:0deg;margin:0;justify-self:center}
+.hero-visual figcaption{gap:1em}
+.header nav a{padding-block:7px}
+.app-grid{gap:0;border-block:1px solid var(--line)}
+.app-card{background:none;color:var(--ink);border-radius:0;padding:clamp(20px,3vw,36px) clamp(12px,2vw,26px);gap:0 clamp(12px,2vw,25px)}
+.app-card:first-child{padding-inline-start:0}
+.app-card:last-child{padding-inline-end:0;border-inline-start:1px solid var(--line)}
+.app-card p:not(.card-label){color:var(--muted)}
+.app-card h3{line-height:1.08}
+.app-card .card-label{color:var(--accent);letter-spacing:.065em}
+.flight-card .card-label{color:#2b5580}
+.card-art,.flight-card .card-art{background:#edf1ed;border:1px solid var(--line);box-shadow:none}
+.flight-card .card-art{background:#eff2f6}
+.contact-band{border-top:1px solid var(--line);border-radius:0;background:white;padding:clamp(26px,4vw,48px) 0}
+.product-visual{border-radius:16px}
+.product-visual .device{box-shadow:0 9px 20px #172b2518}
+.flight .product-visual{background:#eef3f7}
+.flight .product-visual figcaption{color:#405b73}
+.features{gap:0;border-bottom:1px solid var(--line)}
+.features article{border:0;border-radius:0;border-top:1px solid var(--line);padding:clamp(16px,2.5vw,28px) clamp(12px,2vw,26px)}
+.features article:first-child{padding-inline-start:0}
+.features article+article{border-inline-start:1px solid var(--line)}
+.features article>span{color:var(--accent)}
+.shot{border:0;background:none;padding:clamp(8px,1.5vw,16px)}
+.shot img{outline:1px solid var(--line);outline-offset:-1px}
+@media(max-width:760px){
+  .hero-visual .device{max-width:160px}
+  .app-card:first-child,.app-card:last-child{padding-inline:0}
+  .app-card:last-child{border-inline-start:0;border-top:1px solid var(--line)}
+  .features article,.features article+article{border-inline-start:0;padding-inline:0}
+}
+@media(max-width:510px){
+  .hero-visual{column-gap:10px}
+  .shot{padding-inline:6px}
+}
