@@ -92,3 +92,47 @@ h3{font-size:1.21rem;line-height:1.28;letter-spacing:-.024em}
   .shot figcaption{font-size:.67rem}.lead{margin-top:1rem}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Editorial polish: one lead, original product imagery, readable mobile screenshots. */
+.hero{gap:clamp(24px,4vw,56px)}
+.hero-visual{border:1px solid #e0e8df;row-gap:20px}
+.hero-visual .device{max-width:216px}
+.hero-visual figcaption{letter-spacing:.06em}
+.app-card{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(82px,.48fr);
+  grid-template-rows:auto 1fr;gap:0 clamp(12px,2.7vw,34px);
+  align-items:start;padding:clamp(20px,3.2vw,36px)
+}
+.card-copy{grid-column:1;grid-row:1;min-width:0}
+.card-copy .card-label{margin:0 0 .65rem;font:.7rem/1.25 ui-monospace,Consolas,monospace;letter-spacing:.085em;font-weight:700}
+.app-card h3{font-size:clamp(1.85rem,3.3vw,3.1rem);text-wrap:balance}
+.app-card .links{grid-column:1;grid-row:2;align-self:end;gap:6px 14px}
+.card-art{grid-column:2;grid-row:1 / span 2;align-self:center;padding:4px;width:100%;max-width:140px;justify-self:end;background:#23352e;border-radius:14px;box-shadow:0 8px 18px #142a2521}
+.card-art img{width:100%;border-radius:10px}
+.flight-card .card-art{background:#0d1825;box-shadow:0 8px 18px #0003}
+.product-name{font-size:.88rem;line-height:1.35;font-weight:750;margin-bottom:.82rem}
+.product-name span{font-weight:500;color:var(--muted);margin-left:.35em}
+.shot a{display:block;width:min(100%,240px);margin-inline:auto;border-radius:clamp(6px,1.6vw,12px)}
+.shot a img{width:100%}
+.shot a:hover{outline:2px solid var(--accent);outline-offset:3px}
+.contact-band .button{min-height:44px}
+@media(max-width:960px) and (min-width:761px){
+  .app-card{grid-template-columns:minmax(0,1fr) 88px}
+}
+@media(max-width:760px){
+  .hero-visual .device{max-width:170px}
+  .app-grid{grid-template-columns:minmax(0,1fr)}
+  .app-card{grid-template-columns:minmax(0,1fr) clamp(80px,25vw,132px)}
+}
+@media(max-width:510px){
+  .gallery .shots{
+    grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(72%,245px);
+    overflow-x:auto;overscroll-behavior-inline:contain;gap:10px;padding:4px 4px 12px;
+    scroll-snap-type:x mandatory;scroll-padding-inline:4px;scrollbar-color:#819487 var(--soft)
+  }
+  .gallery .shots:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .shot{scroll-snap-align:start;padding:10px 10px 12px}
+  .shot figcaption{font-size:.82rem}
+}
+
+.link-arrow{display:inline-block;vertical-align:-.13em;flex:none}
