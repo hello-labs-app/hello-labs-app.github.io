@@ -14,7 +14,7 @@ Publish the `main` branch, root folder, through GitHub Pages. Expected URL: http
 ## Content notes
 
 - The app descriptions reflect the current public Google Play listings. Do not describe test builds as published releases.
-- The introduction pages use screenshots from those public listings. Example flight and travel data is not live.
+- The introduction pages use app captures and screenshots from the public listings. Images retain their original aspect ratios. Example flight and travel data is not live.
 - `privacy.html` describes this static website only, not the mobile app.
 - No analytics, tracking cookies, external fonts or contact-form service is configured.
 - Google Search Console verification is separate from publishing this site. Add only the exact verification file or meta tag supplied by the account owner. Website publication does not complete Google Play organization verification.

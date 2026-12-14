@@ -180,3 +180,12 @@ h3{font-size:1.21rem;line-height:1.28;letter-spacing:-.024em}
   .hero-visual{column-gap:10px}
   .shot{padding-inline:6px}
 }
+
+/* Native phone screenshots; never force a 9:16 media box. */
+.hero-visual .device{max-width:186px}
+.product-visual .device{max-width:198px}
+.card-art{max-width:118px}
+.korea .shots{grid-template-columns:repeat(4,minmax(0,1fr))}
+.shot img{height:auto}
+@media(max-width:760px){.hero-visual .device{max-width:152px}}
+@media(max-width:510px){.korea .shots{grid-template-columns:none}}
