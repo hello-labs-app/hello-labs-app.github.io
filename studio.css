@@ -28,8 +28,8 @@ h3{font-size:1.21rem;line-height:1.28;letter-spacing:-.024em}
 .hero-visual,.product-visual{display:grid;position:relative;isolation:isolate;align-items:center;justify-items:center;border-radius:24px;background:var(--soft);padding:clamp(16px,4vw,44px);overflow:hidden;min-width:0}
 .hero-visual{grid-template-columns:1fr 1fr;column-gap:clamp(7px,2vw,22px);row-gap:18px}
 .route{position:absolute;inset:0;width:100%;height:100%;color:#88a28d;z-index:-1;pointer-events:none}
-.device{min-width:0;width:100%;max-width:204px;background:#1c302b;border:1px solid #1c302b;padding:4px;border-radius:clamp(12px,2vw,22px);box-shadow:0 14px 26px #162e2528;overflow:hidden}
-.device img{width:100%;border-radius:inherit;object-fit:contain}
+.device{--outer-radius:clamp(12px,2vw,22px);min-width:0;width:100%;max-width:204px;background:#1c302b;border:1px solid #1c302b;padding:4px;border-radius:var(--outer-radius);box-shadow:0 14px 26px #162e2528;overflow:hidden}
+.device img{width:100%;object-fit:contain}
 .device-left{rotate:-6deg;justify-self:end}
 .device-right{rotate:5deg;justify-self:start;margin-top:17%}
 .hero-visual figcaption,.product-visual figcaption{font:700 clamp(.52rem,1vw,.67rem)/1.4 ui-monospace,Consolas,monospace;letter-spacing:.07em;color:var(--muted);text-align:center}
@@ -107,8 +107,10 @@ h3{font-size:1.21rem;line-height:1.28;letter-spacing:-.024em}
 .card-copy .card-label{margin:0 0 .65rem;font:.7rem/1.25 ui-monospace,Consolas,monospace;letter-spacing:.085em;font-weight:700}
 .app-card h3{font-size:clamp(1.85rem,3.3vw,3.1rem);text-wrap:balance}
 .app-card .links{grid-column:1;grid-row:2;align-self:end;gap:6px 14px}
-.card-art{grid-column:2;grid-row:1 / span 2;align-self:center;padding:4px;width:100%;max-width:140px;justify-self:end;background:#23352e;border-radius:14px;box-shadow:0 8px 18px #142a2521}
-.card-art img{width:100%;border-radius:10px}
+.card-art{--outer-radius:14px;grid-column:2;grid-row:1 / span 2;align-self:center;padding:4px;width:100%;max-width:140px;justify-self:end;background:#23352e;border-radius:var(--outer-radius);box-shadow:0 8px 18px #142a2521}
+.card-art img{width:100%}
+/* Shared corner center: the inner curve is inset by the 4px padding and 1px border. */
+.device img,.card-art img{border-radius:calc(var(--outer-radius) - 5px)}
 .flight-card .card-art{background:#0d1825;box-shadow:0 8px 18px #0003}
 .product-name{font-size:.88rem;line-height:1.35;font-weight:750;margin-bottom:.82rem}
 .product-name span{font-weight:500;color:var(--muted);margin-left:.35em}
